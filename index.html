@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetCrumbs Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SweetCrumbs Bakery</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Freshly Baked, Made with Love</h2>
+        <p>At SweetCrumbs Bakery, we bake fresh breads, cakes, and pastries every morning using simple, quality ingredients.</p>
+        <div class="hero-actions">
+          <button id="explore-btn">Explore Our Bakery</button>
+          <a href="#menu" class="view-menu-link">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-card">
+        <div class="about-heading">
+          <span class="section-label">Our Story</span>
+          <h2>About Us</h2>
+        </div>
+        <p>SweetCrumbs Bakery is a small, family-run bakery. We love sharing warm, homemade treats with our neighbours and making every visit feel like home.</p>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="menu-header">
+        <span class="section-label">Our Menu</span>
+        <h2>Our Freshly Baked Favourites</h2>
+      </div>
+
+      <div class="menu-grid">
+        <article class="product-card">
+          <div class="product-icon">🎂</div>
+          <h3>Chocolate Cake</h3>
+          <p class="product-description">Rich, moist layers of chocolate sponge covered in smooth chocolate ganache.</p>
+          <p class="product-price">₹450</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-icon">🥐</div>
+          <h3>Butter Croissant</h3>
+          <p class="product-description">Flaky, golden and buttery, baked fresh every morning.</p>
+          <p class="product-price">₹90</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-icon">🫐</div>
+          <h3>Blueberry Muffin</h3>
+          <p class="product-description">Soft and fluffy muffin bursting with juicy blueberries.</p>
+          <p class="product-price">₹120</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-icon">🍪</div>
+          <h3>Chocolate Chip Cookies</h3>
+          <p class="product-description">Crispy on the edges, chewy in the middle, loaded with chocolate chips.</p>
+          <p class="product-price">₹150</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-icon">🧁</div>
+          <h3>Strawberry Cupcake</h3>
+          <p class="product-description">Vanilla cupcake topped with light, creamy strawberry frosting.</p>
+          <p class="product-price">₹100</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-icon">🍞</div>
+          <h3>Sourdough Bread</h3>
+          <p class="product-description">Slow-fermented loaf with a crunchy crust and soft, tangy centre.</p>
+          <p class="product-price">₹180</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="order" class="order">
+      <div class="order-header">
+        <span class="section-label">Place an Order</span>
+        <h2>Order Your Favourites</h2>
+      </div>
+
+      <div class="order-card">
+        <form id="order-form" novalidate>
+          <div class="form-group">
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name" placeholder="Enter your name">
+            <p class="error-message" id="name-error"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="product">Choose a Product</label>
+            <select id="product">
+              <option value="Chocolate Cake" data-price="450">Chocolate Cake - ₹450</option>
+              <option value="Butter Croissant" data-price="90">Butter Croissant - ₹90</option>
+              <option value="Blueberry Muffin" data-price="120">Blueberry Muffin - ₹120</option>
+              <option value="Chocolate Chip Cookies" data-price="150">Chocolate Chip Cookies - ₹150</option>
+              <option value="Strawberry Cupcake" data-price="100">Strawberry Cupcake - ₹100</option>
+              <option value="Sourdough Bread" data-price="180">Sourdough Bread - ₹180</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" value="1">
+            <p class="error-message" id="quantity-error"></p>
+          </div>
+
+          <div class="order-total">
+            <span>Total Price</span>
+            <strong id="total-price">₹450</strong>
+          </div>
+
+          <button type="submit">Place Order</button>
+        </form>
+
+        <div id="order-summary" class="order-summary" hidden>
+          <h3>🎉 Thank you for your order!</h3>
+          <p class="summary-message">Your treats are being prepared with love. Here are your order details:</p>
+          <ul>
+            <li><span>Name</span><strong id="summary-name"></strong></li>
+            <li><span>Product</span><strong id="summary-product"></strong></li>
+            <li><span>Quantity</span><strong id="summary-quantity"></strong></li>
+            <li><span>Total</span><strong id="summary-total"></strong></li>
+          </ul>
+          <p class="summary-note">This is a demo order. Nothing has been sent to the bakery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-header">
+        <span class="section-label">Contact Us</span>
+        <h2>Get in Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card contact-details">
+          <h3>SweetCrumbs Bakery</h3>
+          <ul>
+            <li>
+              <span class="contact-icon">✉️</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@sweetcrumbs.example">hello@sweetcrumbs.example</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">📞</span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">📍</span>
+              <div>
+                <span class="contact-label">Address</span>
+                <span>12, Bakery Street, Chennai, Tamil Nadu</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">🕘</span>
+              <div>
+                <span class="contact-label">Opening Hours</span>
+                <span>Monday to Saturday, 9:00 AM to 8:00 PM</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" placeholder="Your name">
+              <p class="error-message" id="contact-name-error"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" placeholder="you@example.com">
+              <p class="error-message" id="contact-email-error"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="5" placeholder="How can we help?"></textarea>
+              <p class="error-message" id="contact-message-error"></p>
+            </div>
+
+            <button type="submit">Send Message</button>
+            <p class="demo-note">Demo form: messages are not sent to a real inbox.</p>
+          </form>
+
+          <div id="contact-confirmation" class="contact-confirmation" hidden>
+            <h3>💌 Thank you, <span id="contact-confirm-name"></span>!</h3>
+            <p>Thanks for reaching out! This is a demo form, so your message was not sent to a real inbox.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SweetCrumbs Bakery &copy; 2026. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

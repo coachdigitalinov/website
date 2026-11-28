@@ -61,6 +61,13 @@ nameInput.addEventListener("input", function () {
   showError(nameInput, nameError, "");
 });
 
+// Clear the quantity error once the quantity becomes valid again
+quantityInput.addEventListener("input", function () {
+  if (isValidQuantity(getQuantity())) {
+    showError(quantityInput, quantityError, "");
+  }
+});
+
 // Handle the "Place Order" button
 orderForm.addEventListener("submit", function (event) {
   // Stop the page from reloading
